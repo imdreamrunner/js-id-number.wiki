@@ -11,3 +11,5 @@ The [National Registration Identity Card](https://en.wikipedia.org/wiki/National
 * @ is the checksum letter calculated with respect to # and 0000000.
 
 ## Algorithm
+
+Please check our implementation [here](https://github.com/imdreamrunner/js-id-number-validator/blob/master/src/sg.ts).
